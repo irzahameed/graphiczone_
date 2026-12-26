@@ -1,0 +1,8 @@
+{
+  "name": "GraphicsZone",
+  "description": "Digital agency for branding, logo design, websites, mobile apps, and social media management in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
